@@ -1,0 +1,4 @@
+*.horusaddon -text whitespace=cr-at-eol
+*.png binary
+*.md text eol=lf
+*.svg text eol=lf

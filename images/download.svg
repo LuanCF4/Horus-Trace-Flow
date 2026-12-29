@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="344" height="66" viewBox="0 0 344 66" role="img" aria-label="Download Trace Flow">
+  <title>Download Trace Flow · 1.1.0</title>
+  <rect x="1" y="1" width="342" height="64" rx="15" fill="#076459" stroke="#ffffff" stroke-opacity=".28"/>
+  <g fill="none" stroke="#fff" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M36 18v19m-8-8 8 8 8-8M24 38v6a2 2 0 0 0 2 2h20a2 2 0 0 0 2-2v-6"/>
+  </g>
+  <g font-family="Arial,Helvetica,sans-serif" fill="white">
+    <text x="64" y="30" font-size="19" font-weight="700">Download Trace Flow</text>
+    <text x="64" y="49" font-size="13">v1.1.0  ·  .horusaddon  ·  50.5 KiB</text>
+  </g>
+</svg>
